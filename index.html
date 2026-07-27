@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anna Pessoa Nutricionista em Santa Bárbara, MG. Atendimento para gestantes, crianças e saúde da mulher. Fertilidade, SOP, endometriose, menopausa e acompanhamento presencial ou online." />
+  <meta name="keywords" content="nutricionista, Santa Bárbara MG, gestante, criança, saúde da mulher, fertilidade, SOP, endometriose, menopausa, Anna Pessoa, Método Ísis" />
+  <meta name="author" content="Anna Pessoa Nutricionista" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Anna Pessoa Nutricionista | Gestante, Criança e Saúde da Mulher" />
+  <meta property="og:description" content="Nutrição especializada em fertilidade, gestação, SOP, endometriose, menopausa e saúde da mulher em Santa Bárbara, MG." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="theme-color" content="#fd91b1" />
+  <title>Anna Pessoa Nutricionista | Gestante, Criança e Saúde da Mulher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root{
+      --bg:#fffafc;
+      --card:#ffffff;
+      --text:#243042;
+      --muted:#667085;
+      --primary:#fd91b1;
+      --primary-2:#e8d9e8;
+      --accent:#7b5cff;
+      --accent-2:#5d4be0;
+      --border:rgba(36,48,66,.10);
+      --shadow:0 20px 60px rgba(125, 78, 110, .12);
+      --radius:24px;
+      --max:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(253,145,177,.18), transparent 28%),
+        radial-gradient(circle at top right, rgba(123,92,255,.12), transparent 24%),
+        linear-gradient(180deg, #fff 0%, var(--bg) 100%);
+      color:var(--text);
+      line-height:1.6;
+    }
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(100% - 32px, var(--max));margin:0 auto}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:.65rem;
+      padding:14px 22px;border-radius:999px;font-weight:700;border:1px solid transparent;
+      transition:.25s ease; cursor:pointer;
+    }
+    .btn-primary{
+      background:linear-gradient(135deg,var(--primary),#ffb3cb);
+      color:#fff; box-shadow:0 14px 30px rgba(253,145,177,.35);
+    }
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(253,145,177,.42)}
+    .btn-secondary{
+      background:rgba(255,255,255,.7); backdrop-filter:blur(10px);
+      border-color:var(--border); color:var(--text);
+    }
+    .btn-secondary:hover{transform:translateY(-2px);border-color:rgba(123,92,255,.25)}
+    .badge{
+      display:inline-flex;align-items:center;gap:.45rem;
+      padding:10px 14px;border-radius:999px;
+      background:rgba(232,217,232,.55);
+      color:#5a4865;font-weight:600;font-size:.92rem;
+    }
+    header{
+      position:sticky;top:0;z-index:50;
+      background:rgba(255,250,252,.72);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(36,48,66,.06);
+    }
+    .nav{
+      min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand-mark{
+      width:44px;height:44px;border-radius:14px;
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      box-shadow:0 12px 24px rgba(123,92,255,.16);
+      display:grid;place-items:center;color:#fff;
+    }
+    .brand strong{display:block;font-size:1rem}
+    .brand span{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+    .nav-links{display:none;gap:26px;color:#495464;font-weight:600}
+    .nav-links a:hover{color:var(--accent)}
+    .hero{
+      padding:32px 0 18px;
+    }
+    .hero-grid{
+      display:grid;gap:22px;align-items:center;
+    }
+    .hero-copy{
+      padding:8px 0 18px;
+    }
+    h1{
+      font-size:clamp(2.2rem, 6vw, 4.8rem);
+      line-height:1.02;
+      letter-spacing:-.04em;
+      margin:14px 0 16px;
+    }
+    .lead{font-size:1.06rem;color:var(--muted);max-width:58ch}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    .hero-stats{
+      display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px;max-width:560px;
+    }
+    .stat{
+      background:rgba(255,255,255,.8);border:1px solid var(--border);border-radius:18px;
+      padding:16px;box-shadow:var(--shadow)
+    }
+    .stat strong{display:block;font-size:1.15rem}
+    .stat span{color:var(--muted);font-size:.92rem}
+    .hero-media{
+      position:relative;
+    }
+    .hero-card{
+      border-radius:28px;overflow:hidden;box-shadow:var(--shadow);background:var(--card);
+      border:1px solid rgba(36,48,66,.08);
+    }
+    .hero-card img{width:100%;height:420px;object-fit:cover}
+    .floating-note{
+      position:absolute;left:14px;right:14px;bottom:14px;
+      background:rgba(255,255,255,.88);backdrop-filter:blur(12px);
+      border:1px solid rgba(255,255,255,.55);
+      border-radius:20px;padding:16px;
+      display:flex;gap:12px;align-items:flex-start;box-shadow:0 16px 40px rgba(36,48,66,.12)
+    }
+    .floating-note i{color:var(--accent)}
+    section{padding:64px 0}
+    .section-head{display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+    .section-head h2{font-size:clamp(1.7rem, 4vw, 2.8rem);margin:0;letter-spacing:-.03em}
+    .section-head p{margin:0;color:var(--muted);max-width:70ch}
+    .about-grid,.contact-grid{display:grid;gap:18px}
+    .about-card,.service-card,.testimonial,.contact-card{
+      background:rgba(255,255,255,.86);border:1px solid var(--border);border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+    .about-card{padding:24px}
+    .about-list{display:grid;gap:14px;margin-top:18px}
+    .about-item{display:flex;gap:12px;align-items:flex-start}
+    .about-item i{color:var(--primary);margin-top:3px}
+    .services-grid,.testimonials-grid{
+      display:grid;gap:16px;
+    }
+    .service-card{padding:22px}
+    .service-icon{
+      width:52px;height:52px;border-radius:18px;
+      background:linear-gradient(135deg, rgba(253,145,177,.22), rgba(123,92,255,.16));
+      display:grid;place-items:center;color:var(--accent);margin-bottom:14px
+    }
+    .service-card h3,.testimonial h3{margin:0 0 8px;font-size:1.15rem}
+    .service-card p,.testimonial p{margin:0;color:var(--muted)}
+    .service-card ul{padding-left:18px;color:var(--muted);margin:14px 0 0}
+    .testimonial{padding:22px}
+    .testimonial .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+    .stars{color:#f5a623;letter-spacing:2px}
+    .contact-grid{grid-template-columns:1fr}
+    .contact-card{padding:24px}
+    .contact-list{display:grid;gap:14px;margin-top:18px}
+    .contact-row{display:flex;gap:12px;align-items:flex-start}
+    .contact-row i{color:var(--accent);margin-top:4px}
+    .contact-map{
+      overflow:hidden;border-radius:var(--radius);min-height:320px;border:1px solid var(--border);box-shadow:var(--shadow)
+    }
+    .contact-map iframe{width:100%;height:100%;min-height:320px;border:0}
+    footer{
+      padding:28px 0 92px;color:var(--muted);
+      border-top:1px solid rgba(36,48,66,.08)
+    }
+    .footer-wrap{
+      display:flex;flex-direction:column;gap:14px;align-items:flex-start;justify-content:space-between
+    }
+    .float-whatsapp{
+      position:fixed;right:18px;bottom:18px;z-index:60;
+      width:58px;height:58px;border-radius:50%;
+      background:#25D366;color:#fff;display:grid;place-items:center;
+      box-shadow:0 16px 32px rgba(37,211,102,.35);
+      animation:pulse 2.2s infinite;
+    }
+    @keyframes pulse{
+      0%{transform:scale(1);box-shadow:0 16px 32px rgba(37,211,102,.35)}
+      70%{transform:scale(1.05);box-shadow:0 0 0 14px rgba(37,211,102,0)}
+      100%{transform:scale(1);box-shadow:0 16px 32px rgba(37,211,102,.0)}
+    }
+    .reveal{opacity:0;transform:translateY(18px);transition:.8s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media (min-width: 760px){
+      .nav-links{display:flex}
+      .hero-grid{grid-template-columns:1.05fr .95fr;gap:28px}
+      .about-grid{grid-template-columns:1fr 1fr}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .testimonials-grid{grid-template-columns:repeat(3,1fr)}
+      .contact-grid{grid-template-columns:1fr 1fr}
+      .footer-wrap{flex-direction:row;align-items:center}
+      .hero-card img{height:520px}
+      .hero{padding:48px 0 24px}
+    }
+    @media (min-width: 1024px){
+      .services-grid{grid-template-columns:repeat(4,1fr)}
+      .hero-copy{padding-right:14px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Anna Pessoa Nutricionista">
+        <div class="brand-mark"><i data-lucide="leaf"></i></div>
+        <div>
+          <strong>Anna Pessoa</strong>
+          <span>Nutricionista</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-primary" href="https://wa.me/5531972674120" target="_blank" rel="noopener noreferrer">
+        <i data-lucide="message-circle"></i> Agendar
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge"><i data-lucide="sparkles"></i> CRN 27975L • Criadora do Método Ísis</span>
+          <h1>Nutrição especializada para <span style="color:var(--accent)">fertilidade</span>, gestação, criança e saúde da mulher.</h1>
+          <p class="lead">Atendimento humanizado em Santa Bárbara, MG, com foco em resultados reais e acompanhamento personalizado para mulheres em todas as fases: fertilidade, SOP, endometriose, menopausa, gestação e infância.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5531972674120" target="_blank" rel="noopener noreferrer"><i data-lucide="whatsapp"></i> Falar no WhatsApp</a>
+            <a class="btn btn-secondary" href="#contato"><i data-lucide="calendar-days"></i> Consultar horários</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>+300 positivos</strong>
+              <span>histórias de gravidez com apoio nutricional</span>
+            </div>
+            <div class="stat">
+              <strong>Presencial e online</strong>
+              <span>mais praticidade para sua rotina</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media reveal">
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80" alt="Nutricionista atendendo paciente em ambiente profissional" />
+          </div>
+          <div class="floating-note">
+            <i data-lucide="heart-handshake"></i>
+            <div>
+              <strong>Saúde, acolhimento e estratégia</strong>
+              <p style="margin:4px 0 0;color:var(--muted)">Planos alimentares personalizados para cada fase da vida da mulher.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="badge"><i data-lucide="user-round"></i> Sobre a profissional</span>
+          <h2>Uma nutrição feita para cuidar de você com ciência e empatia.</h2>
+          <p>Anna Pessoa é nutricionista especialista em fertilidade e saúde da mulher, com atuação em gestantes, crianças e condições como SOP, endometriose e menopausa. Seu trabalho une técnica, acolhimento e acompanhamento próximo para construir saúde de forma sustentável.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3 style="margin-top:0">Acompanhamento com propósito</h3>
+            <p style="color:var(--muted)">Cada atendimento é pensado para entender sua rotina, suas dificuldades e seus objetivos. Nada de dietas genéricas: o plano é construído para sua realidade e evolução.</p>
+            <div class="about-list">
+              <div class="about-item"><i data-lucide="check-circle-2"></i><div><strong>Foco em resultado</strong><br><span style="color:var(--muted)">Ajustes nutricionais com metas claras e acompanhamento.</span></div></div>
+              <div class="about-item"><i data-lucide="check-circle-2"></i><div><strong>Base científica</strong><br><span style="color:var(--muted)">Condutas seguras para cada etapa da saúde feminina.</span></div></div>
+              <div class="about-item"><i data-lucide="check-circle-2"></i><div><strong>Atendimento humano</strong><br><span style="color:var(--muted)">Escuta ativa, acolhimento e orientação prática.</span></div></div>
+            </div>
+          </div>
+          <div class="about-card reveal">
+            <h3 style="margin-top:0">Por que escolher a Anna Pessoa?</h3>
+            <p style="color:var(--muted)">Com experiência em nutrição para fertilidade e gestação, a proposta é apoiar a mulher em todas as fases do ciclo de vida, incluindo a alimentação infantil quando necessário.</p>
+            <div class="about-list">
+              <div class="about-item"><i data-lucide="baby"></i><div><strong>Gestantes e crianças</strong><br><span style="color:var(--muted)">Cuidado nutricional desde a gravidez até a introdução alimentar.</span></div></div>
+              <div class="about-item"><i data-lucide="flower-2"></i><div><strong>Saúde da mulher</strong><br><span style="color:var(--muted)">SOP, endometriose, menopausa e equilíbrio hormonal.</span></div></div>
+              <div class="about-item"><i data-lucide="monitor-smartphone"></i><div><strong>Online ou presencial</strong><br><span style="color:var(--muted)">Atendimento flexível para facilitar sua adesão ao tratamento.</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="badge"><i data-lucide="stethoscope"></i> Serviços</span>
+          <h2>Soluções nutricionais para cada fase da sua vida.</h2>
+          <p>Os atendimentos são personalizados para promover bem-estar, saúde hormonal e melhor qualidade de vida, com condutas adaptadas aos seus objetivos.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><i data-lucide="baby"></i></div>
+            <h3>Gestação e pré-concepção</h3>
+            <p>Planejamento alimentar para aumentar as chances de uma gestação saudável, com suporte antes e durante a gravidez.</p>
+            <ul>
+              <li>Preparação nutricional para engravidar</li>
+              <li>Suporte na gestação</li>
+              <li>Orientações para sintomas comuns</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon"><i data-lucide="heart-pulse"></i></div>
+            <h3>Fertilidade e Método Ísis</h3>
+            <p>Acompanhamento focado em fertilidade com estratégias nutricionais individualizadas e método exclusivo de trabalho.</p>
+            <ul>
+              <li>Apoio à ovulação e ao ciclo menstrual</li>
+              <li>Reeducação alimentar estratégica</li>
+              <li>Plano personalizado por objetivos</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon"><i data-lucide="female"></i></div>
+            <h3>SOP, endometriose e menopausa</h3>
+            <p>Condutas nutricionais para aliviar sintomas, melhorar exames e apoiar equilíbrio hormonal em diferentes momentos.</p>
+            <ul>
+              <li>Controle inflamatório</li>
+              <li>Organização da rotina alimentar</li>
+              <li>Estratégias para saúde hormonal</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon"><i data-lucide="apple"></i></div>
+            <h3>Infantil e família</h3>
+            <p>Orientação para alimentação da criança, incluindo seletividade alimentar, rotina e apoio aos pais.</p>
+            <ul>
+              <li>Introdução alimentar</li>
+              <li>Construção de hábitos saudáveis</li>
+              <li>Suporte à família</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="badge"><i data-lucide="message-square-heart"></i> Depoimentos</span>
+          <h2>Resultados que fortalecem a confiança no acompanhamento.</h2>
+          <p>Histórias de pacientes que encontraram acolhimento, direção e evolução com um cuidado nutricional mais personalizado.</p>
+        </div>
+        <div class="testimonials-grid">
+          <article class="testimonial reveal">
+            <div class="top">
+              <h3>“Consegui engravidar com mais segurança”</h3>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p>A Anna me ajudou a organizar minha alimentação e a entender meu corpo. O acompanhamento foi essencial na minha preparação para a gravidez.</p>
+            <p style="margin-top:14px;color:var(--text);font-weight:700">— Paciente de fertilidade</p>
+          </article>
+          <article class="testimonial reveal">
+            <div class="top">
+              <h3>“A endometriose melhorou muito”</h3>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p>As orientações foram práticas e adaptadas à minha rotina. Senti melhora nos sintomas e mais disposição no dia a dia.</p>
+            <p style="margin-top:14px;color:var(--text);font-weight:700">— Paciente com endometriose</p>
+          </article>
+          <article class="testimonial reveal">
+            <div class="top">
+              <h3>“Acolhimento de verdade”</h3>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p>Saí da consulta com clareza e confiança. A abordagem foi muito humana, sem terrorismo nutricional e com foco no que eu realmente precisava.</p>
+            <p style="margin-top:14px;color:var(--text);font-weight:700">— Paciente em acompanhamento</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="badge"><i data-lucide="map-pinned"></i> Contato</span>
+          <h2>Agende sua consulta presencial ou online.</h2>
+          <p>Entre em contato para tirar dúvidas, verificar disponibilidade e iniciar seu acompanhamento nutricional com a Anna Pessoa.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3 style="margin-top:0">Informações de atendimento</h3>
+            <div class="contact-list">
+              <div class="contact-row"><i data-lucide="phone"></i><div><strong>Telefone/WhatsApp</strong><br><a href="https://wa.me/5531972674120" target="_blank" rel="noopener noreferrer">(31) 97267-4120</a></div></div>
+              <div class="contact-row"><i data-lucide="map-pin"></i><div><strong>Endereço</strong><br><span style="color:var(--muted)">R. Antônio Pereira Rocha, 149 - 2° andar, sala 13 - Centro, Santa Bárbara - MG, 35960-000, Brasil</span></div></div>
+              <div class="contact-row"><i data-lucide="clock-3"></i><div><strong>Atendimento</strong><br><span style="color:var(--muted)">Presencial em Santa Bárbara, MG e online para todo o Brasil.</span></div></div>
+              <div class="contact-row"><i data-lucide="mail"></i><div><strong>Especialidades</strong><br><span style="color:var(--muted)">Fertilidade, gestação, SOP, endometriose, menopausa, saúde da mulher e infantil.</span></div></div>
+            </div>
+            <div class="hero-actions" style="margin-top:22px">
+              <a class="btn btn-primary" href="https://wa.me/5531972674120" target="_blank" rel="noopener noreferrer"><i data-lucide="whatsapp"></i> Chamar no WhatsApp</a>
+              <a class="btn btn-secondary" href="tel:+5531972674120"><i data-lucide="phone-call"></i> Ligar agora</a>
+            </div>
+          </div>
+          <div class="contact-map reveal" aria-label="Mapa do endereço">
+            <iframe
+              src="https://www.google.com/maps?q=R.%20Ant%C3%B4nio%20Pereira%20Rocha,%20149%20-%202%C2%B0%20andar,%20sala%2013%20-%20Centro,%20Santa%20B%C3%A1rbara%20-%20MG,%2035960-000,%20Brasil&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa Anna Pessoa Nutricionista"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div>
+        <strong style="color:var(--text)">Anna Pessoa Nutricionista</strong><br>
+        <span>Gestante, Criança e Saúde da Mulher • Santa Bárbara, MG</span>
+      </div>
+      <div>
+        <span>CRN 27975L • Criadora do Método Ísis • +300 positivos</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="float-whatsapp" href="https://wa.me/5531972674120" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+    <i data-lucide="message-circle-more"></i>
+  </a>
+
+  <script>
+    lucide.createIcons();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, {threshold: 0.14});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
